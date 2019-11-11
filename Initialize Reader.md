@@ -1,0 +1,40 @@
+# R2D2BC
+## Initialize Reader
+	<head>
+	    <!-- R2 Reader CSS -->
+	    <link rel="stylesheet" href="reader.css" />
+	
+	    <script> var exports = {}; </script>
+	    <script src="reader.js"></script>
+	</head>
+	<body>
+	 	<script>
+	        
+	        D2Reader.load({
+	            url: new URL("http.....")
+	        }).then(instance => {
+	            console.log("D2Reader loaded ", instance);
+	        }).catch(error => {
+	            console.error("error.message ", error.message);
+	        });
+	  
+	    </script>
+    </body>
+    
+### ... with Initial Reading Position
+  	<script>
+    
+        var lastReadingPosition = '{"href":"/OEBPS/Text/cover.xhtml","locations":{"progression":0.2},"created":"2019-05-21T12:53:08.145Z","type":"application/xhtml+xml","title":"Cover"}';
+    
+        D2Reader.load({
+            url: new URL("http....."),
+            lastReadingPosition: lastReadingPosition
+        }).then(instance => {
+            console.log("D2Reader loaded ", instance);
+        }).catch(error => {
+            console.error("error.message ", error.message);
+        });
+  
+    </script>
+
+
