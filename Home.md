@@ -20,3 +20,5 @@ Welcome to the R2D2BC wiki!
    2. Navigator API
    3. Bookmark API
 4. [Callback API](https://github.com/d-i-t-a/R2D2BC/wiki/Callback-API)
+5. [Modules](https://github.com/d-i-t-a/R2D2BC/wiki/Modules)
+   1. Bookmarks
