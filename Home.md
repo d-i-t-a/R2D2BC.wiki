@@ -12,3 +12,8 @@ Welcome to the R2D2BC wiki!
 **Install via package.json:**
 
 	"@d-i-t-a/reader": "1.0.1"
+
+1. [Initialize Reader](https://github.com/d-i-t-a/R2D2BC/wiki/Initialize-Reader)
+2. [Injectables](https://github.com/d-i-t-a/R2D2BC/wiki/Injectables)
+3. [User Settings API](https://github.com/d-i-t-a/R2D2BC/wiki/User-Settings-API)
+4. [Callback API](https://github.com/d-i-t-a/R2D2BC/wiki/Callback-API)
