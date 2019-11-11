@@ -1,6 +1,9 @@
 0. [GitHub Package](https://github.com/d-i-t-a/R2D2BC/wiki/GitHub-Package)
 1. [Initialize Reader](https://github.com/d-i-t-a/R2D2BC/wiki/Initialize-Reader)
 2. [Injectables](https://github.com/d-i-t-a/R2D2BC/wiki/Injectables)
+   1. Readium CSS
+   2. Footnotes
+   3. Fonts
 3. [Reader API](https://github.com/d-i-t-a/R2D2BC/wiki/Reader-API)
    1. User Settings API
    2. Navigator API
