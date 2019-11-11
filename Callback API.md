@@ -12,6 +12,21 @@
                         )
                     })
                 },
+                addBookmark: function (bookmark) {
+                    return new Promise(function (resolve, reject) {
+                        bookmark.id = Math.random()
+                        resolve(
+                            bookmark
+                        )
+                    })
+                },
+                deleteBookmark: function (bookmark) {
+                    return new Promise(function (resolve, reject) {
+                        resolve(
+                            bookmark
+                        )
+                    })
+                }
             }
         }).then(instance => {
             console.log("D2Reader loaded ", instance);

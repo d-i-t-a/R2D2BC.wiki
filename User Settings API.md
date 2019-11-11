@@ -1,5 +1,6 @@
 # R2D2BC
-## User Settings API
+## Reader API
+### User Settings API
 **D2Reader.applyUserSettings(<#json#>)**
 
 	json = {
@@ -51,6 +52,9 @@
 	string = fontSize or letterSpacing or wordSpacing 
 	
 	<button onclick="javascript:D2Reader.decrease('wordSpacing')">word spacing increase</button>
+	
+### Navigator API
+
 **D2Reader.previousResource()**
 
 	<button onclick="javascript:D2Reader.previousResource()">previous resource</button>
@@ -70,6 +74,8 @@
 **D2Reader.goTo(<#locator#>)**
 
 	<button onclick="javascript:D2Reader.goTo({href:'OEBPS/Text/front.xhtml', title:'frontpage', locations:{progression:0}})">go to frontpage</button>
+### Bookmark API
+
 **D2Reader.saveBookmark()**
 
 	<button onclick="javascript:D2Reader.saveBookmark()">add bookmark</button>
