@@ -2,7 +2,7 @@
 1. [Initialize Reader](https://github.com/d-i-t-a/R2D2BC/wiki/Initialize-Reader)
 2. [Injectables](https://github.com/d-i-t-a/R2D2BC/wiki/Injectables)
 3. [Reader API](https://github.com/d-i-t-a/R2D2BC/wiki/Reader-API)
-* User Settings API
-* Navigator API
-* Bookmark API
+   1. User Settings API
+   2. Navigator API
+   3. Bookmark API
 4. [Callback API](https://github.com/d-i-t-a/R2D2BC/wiki/Callback-API)
