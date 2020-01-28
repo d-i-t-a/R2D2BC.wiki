@@ -7,11 +7,11 @@ Welcome to the R2D2BC wiki!
 
 **Install from the command line:**
 
-	$ npm install @d-i-t-a/reader@1.0.1
+	$ npm install @d-i-t-a/reader@1.0.3
 
 **Install via package.json:**
 
-	"@d-i-t-a/reader": "1.0.1"
+	"@d-i-t-a/reader": "1.0.3"
 
 1. [Initialize Reader](https://github.com/d-i-t-a/R2D2BC/wiki/Initialize-Reader)
 2. [Injectables](https://github.com/d-i-t-a/R2D2BC/wiki/Injectables)
