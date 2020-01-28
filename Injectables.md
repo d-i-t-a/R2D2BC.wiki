@@ -49,11 +49,11 @@
             { type: 'style', url: 'http://localhost:4444/viewer/readium-css/ReadiumCSS-default.css', r2default: true },
             { type: 'style', url: 'http://localhost:4444/viewer/readium-css/ReadiumCSS-after.css', r2after: true },
 
-// in this example the footnotes script will be injected first 
+            // in this example the footnotes script will be injected first 
             { type: 'script', url: 'http://localhost:4444/viewer/injectables/footnotes/footnotes.js' },
             { type: 'style', url: 'http://localhost:4444/viewer/injectables/footnotes/footnotes.css' },
 
-// then the glossary script
+            // then the glossary script
             { type: 'script', url: 'http://localhost:4444/viewer/injectables/glossary/glossary.js' },
             { type: 'style', url: 'http://localhost:4444/viewer/injectables/glossary/glossary.css' },
         ]
