@@ -75,6 +75,34 @@
   
     </script>
 
+### ... with initial User Settings 
+  	<script>
+    
+        var userSettings = {
+            // appearance: "readium-sepia-on", //readium-default-on, readium-night-on, readium-sepia-on
+            // fontFamily: "serif", //Original, serif, sans-serif
+            // textAlignment: "justify", //"auto", "justify", "start"
+            // columnCount: "auto", // "auto", "1", "2"
+            // verticalScroll: false,
+            // fontSize: 100.0,
+            // wordSpacing: 0.0,
+            // letterSpacing: 0.0,
+            // pageMargins: 2.0,
+            // lineHeight: 1.0
+        }
+
+    
+        D2Reader.load({
+            url: new URL("http....."),
+            userSettings: userSettings
+        }).then(instance => {
+            console.log("D2Reader loaded ", instance);
+        }).catch(error => {
+            console.error("error.message ", error.message);
+        });
+  
+    </script>
+
 ### ... with session vs local storage
    	<script>
     
