@@ -53,6 +53,12 @@
 	
 	<button onclick="javascript:D2Reader.decrease('wordSpacing')">word spacing increase</button>
 	
+**D2Reader.resetUserSettings()**
+	
+	<button onclick="javascript:D2Reader.resetUserSettings()">reset user setting</button>
+
+---	
+	
 ### Navigator API
 
 **D2Reader.previousResource()**
@@ -74,6 +80,29 @@
 **D2Reader.goTo(<#locator#>)**
 
 	<button onclick="javascript:D2Reader.goTo({href:'OEBPS/Text/front.xhtml', title:'frontpage', locations:{progression:0}})">go to frontpage</button>
+	
+**D2Reader.tableOfContents()**
+
+    <button onclick="javascript:D2Reader.tableOfContents().then(result => { 
+                console.log(result)
+                console.log(result.length)
+            })">show table of contents</button>
+
+**D2Reader.bookmarks()**
+
+    <button onclick="javascript:D2Reader.bookmarks().then(result => { 
+                console.log(result)
+                console.log(result.length)
+            })">show booksmarks</button>
+
+**D2Reader.annotations()**
+
+    <button onclick="javascript:D2Reader.annotations().then(result => { 
+                console.log(result)
+                console.log(result.length)
+            })">show annotations</button>
+	
+---	
 ### Bookmark API
 
 **D2Reader.saveBookmark()**
