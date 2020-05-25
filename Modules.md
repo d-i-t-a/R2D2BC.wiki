@@ -42,3 +42,46 @@
 
 	<button onclick="javascript:D2Reader.deleteBookmark({id:123})">delete bookmark</button>
   
+  ---
+### Annotations
+	<script>
+        
+        D2Reader.load({
+            url: new URL("http....."),
+            rights: {
+                enableAnnotations: true
+            },
+            api: {
+                addAnnotation: function (highlight) {
+                    return new Promise(function (resolve, reject) {
+                        highlight.id = Math.random()
+                        resolve(
+                            highlight
+                        )
+                    })
+                },
+                deleteAnnotation: function (highlight) {
+                    return new Promise(function (resolve, reject) {
+                        resolve()
+                    })
+                },
+                selectedAnnotation: function (highlight) {
+                		return new Promise(function (resolve, reject) {
+                        resolve()
+                    })
+                }
+            }
+        }).then(instance => {
+            console.log("D2Reader loaded ", instance);
+        }).catch(error => {
+            console.error("error.message ", error.message);
+        });
+  
+	</script>
+
+### Annotation API
+
+**D2Reader.deleteAnnotation(<#json#>)**
+
+	<button onclick="javascript:D2Reader.deleteAnnotation({id:123})">delete annotation</button>
+  
