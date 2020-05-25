@@ -36,5 +36,19 @@
         });
   
     </script>
+### ... with session vs local storage
+   	<script>
+    
+        D2Reader.load({
+            url: new URL("http....."),
+            useLocalStorage: true // true = local storage, false = session storage (default)
+        }).then(instance => {
+            console.log("D2Reader loaded ", instance);
+        }).catch(error => {
+            console.error("error.message ", error.message);
+        });
+  
+    </script>
+
 
 
