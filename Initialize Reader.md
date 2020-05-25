@@ -60,9 +60,9 @@
     
         var bookmarks = '[{"href":"/OEBPS/Text/cover.xhtml","locations":{"progression":0.2},"created":"2019-05-21T12:53:08.145Z","type":"application/xhtml+xml","title":"Cover"}]';
 
-		var highlights = '[{"href":"/OEBPS/Text/cover.xhtml","locations":{"progression":0.2},"created":"2019-05-21T12:53:08.145Z","type":"application/xhtml+xml","title":"Cover"}]';
+        var highlights = '[{"href":"/OEBPS/Text/cover.xhtml","locations":{"progression":0.2},"created":"2019-05-21T12:53:08.145Z","type":"application/xhtml+xml","title":"Cover"}]';
 
-	    var initialAnnotations = {"bookmarks":bookmarks, "highlights": highlights};
+        var initialAnnotations = {"bookmarks":bookmarks, "highlights": highlights};
 
         D2Reader.load({
             url: new URL("http....."),
