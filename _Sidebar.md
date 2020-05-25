@@ -6,6 +6,7 @@
    3. Glossary
    4. Fonts
    5. Pagebreak
+2. [Injectable Context Menu](https://github.com/d-i-t-a/R2D2BC/wiki/Injectable-Context-Menu)
 3. [Reader API](https://github.com/d-i-t-a/R2D2BC/wiki/Reader-API)
    1. User Settings API
    2. Navigator API
