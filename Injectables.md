@@ -68,6 +68,7 @@
         });
   
 	</script>
+	
 ### Fonts
 	<script>
     
@@ -94,3 +95,52 @@
         });
   
 	</script>
+
+### Appearances
+
+	<script>
+    
+        var injectables = [
+            { type: 'style', url: 'http://localhost:4444/viewer/readium-css/neon-after.css', r2after: true, appearance: 'neon' },
+        ]
+    
+        D2Reader.load({
+            url: new URL("http....."),
+            injectables: injectables
+        }).then(instance => {
+            console.log("D2Reader loaded ", instance);
+        }).catch(error => {
+            console.error("error.message ", error.message);
+        });
+  
+	</script>
+	
+#### Async flag
+
+	
+    // Enforce synchronous behaviour of injected scripts
+    // unless specifically marked async, as though they 
+    // were inserted using <script> tags
+    //
+    // See comment on differing default behaviour of 
+    // dynamically inserted script loading at https://developer.mozilla.org/en-US/docs/Web/HTML/Element/script#Attributes
+    
+    	<script>
+    
+        var injectables = [
+            { type: 'script', url: 'http://localhost:4444/....js' async: true },
+        ]
+    
+        D2Reader.load({
+            url: new URL("http....."),
+            injectables: injectables
+        }).then(instance => {
+            console.log("D2Reader loaded ", instance);
+        }).catch(error => {
+            console.error("error.message ", error.message);
+        });
+  
+	</script>
+
+
+
