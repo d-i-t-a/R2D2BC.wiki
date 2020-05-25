@@ -41,9 +41,9 @@ This html is to be placed anywhere where the reader is being initialized. See he
 	
 	"highlight-toolbox" = is the root toolbox container and within that container there are 2 different containers:
 	
-		"highlight-toolbox-mode-add" = the main toolbox that shows right after a selection has been made
-		"highlight-toolbox-mode-colors" = this is specifically to the colors, when changing the color, but it would not be needed if no colorIcon is defined
-		"highlight-toolbox-mode-edit" = the toolbox that shows when clicking on a highlight
+	"highlight-toolbox-mode-add" = the main toolbox that shows right after a selection has been made
+	"highlight-toolbox-mode-colors" = this is specifically to the colors, when changing the color, but it would not be needed if no colorIcon is defined
+	"highlight-toolbox-mode-edit" = the toolbox that shows when clicking on a highlight
 		
 
 ```
