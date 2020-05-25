@@ -101,6 +101,25 @@
                 console.log(result)
                 console.log(result.length)
             })">show annotations</button>
+            
+**D2Reader.totalResources()**
+
+number of total resources 
+
+    <button onclick="javascript:alert(D2Reader.totalResources())">totalResources</button>
+
+**D2Reader.currentResource**
+
+index of current resource 
+
+    <button onclick="javascript:alert(D2Reader.currentResource())">currentResource</button>
+    
+**D2Reader.mostRecentNavigatedTocItem**
+
+most recent toc href
+
+    <button onclick="javascript:alert(D2Reader.mostRecentNavigatedTocItem())">mostRecentNavigatedTocItem</button>
+
 	
 ---	
 ### Bookmark API
