@@ -112,3 +112,10 @@
 
 	<button onclick="javascript:D2Reader.deleteBookmark({id:123})">delete bookmark</button>
   
+---
+### Annotation API
+
+**D2Reader.deleteAnnotation(<#json#>)**
+
+	<button onclick="javascript:D2Reader.deleteAnnotation({id:123})">delete annotation</button>
+  
